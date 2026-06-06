@@ -1,0 +1,56 @@
+        /* tag name selector */
+
+/* h1{
+    color: red;
+} */
+
+/* id selector  */
+   /* 1.prefixed with
+   2.it will provide unique/id must shoulkd be unique */
+
+/* #a{
+    color: aqua;
+}
+#b{
+    color: blue;
+}
+#c{
+    color: blueviolet;
+} */
+
+/* for group color we use class selector */
+
+/* .mech{
+    color: cadetblue;
+  
+} */
+/* .ece{
+    color: chocolate;
+    background-color: blueviolet;
+} */
+/* .java{
+    font-size: 50px;
+    background-color: brown;
+} */
+/* .cse{
+    color: chartreuse;
+    background-color: cornflowerblue;
+} */
+
+/* group selector */
+
+/* span,p,H5,pre,.mech,#b{
+    background-color: aqua;
+} */
+
+/* UNIVERSAL SELECTOR:- it will select all the element once */
+*{
+    color: red;
+}
+
+/* CSS SIMPLE SELECTOR:- 
+1 id selector (#) 
+2 class selector(.) 
+3 tag name selector(tag name) 
+4 group selector (,)
+5 universal selector(*)  */

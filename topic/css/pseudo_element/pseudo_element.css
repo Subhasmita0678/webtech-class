@@ -1,0 +1,10 @@
+p::selection{
+    background-color: aqua;
+    color: blueviolet;
+}
+p::first-line{
+    background-color: brown;
+}
+p::first-letter{
+    font-size: 50px;
+}

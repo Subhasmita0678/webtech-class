@@ -1,0 +1,16 @@
+div{
+    width: 300px;
+    height: 300px;
+    border: 2px solid black;
+    /* border-radius: 2opx; */
+    border-radius: 50%;
+    /* border-top-left-radius: 50%; */
+    /* border-top-right-shape:50% ; */
+    /* border-bottom-left-radius: 50%; */
+    /* border-bottom-right-radius: 50%; */
+    background-image: url(https://cdn.pixabay.com/photo/2023/05/02/14/15/british-shorthair-7965411_1280.jpg);
+    background-position: center;
+    /* background-size: 300px; */
+      background-size: cover;
+
+}

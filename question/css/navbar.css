@@ -1,0 +1,58 @@
+ *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background-color: white;
+    }
+
+   
+    nav{
+      background-color: white;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+  
+    .logo{
+      color:aqua;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    .menu{
+      display: flex;
+      list-style: none;
+      gap: 25px;
+    }
+
+    .menu li a{
+      color:black;
+      text-decoration: none;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    .menu li a:hover{
+      color:blue;
+    }
+
+  
+    .btn{
+           color:black;
+      padding: 10px 18px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .btn:hover{
+      background-color:aqua;
+    }

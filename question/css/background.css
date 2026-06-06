@@ -1,0 +1,79 @@
+div{
+    width:100%;
+    height: 850px;
+    /* flex-direction: column; */
+    display: flex;
+    align-items:flex-start;
+    justify-content:flex-start;
+    /* border: 2px solid black; */
+    background-image: url(https://images.pexels.com/photos/27023262/pexels-photo-27023262.jpeg?_gl=1*13edffu*_ga*MTQzNjUzNjg0Mi4xNzgwNDk5MzAz*_ga_8JE65Q40S6*czE3ODA0OTkzMDIkbzEkZzEkdDE3ODA0OTk1MzckajYwJGwwJGgw);
+    background-size :cover ;
+    background-repeat: no-repeat;
+    background-position:center;
+    /* color: blue;
+    font-size: 50px;
+    font-family: 'Courier New', Courier, monospace;
+    font-style: italic; */
+    
+}
+h2{
+    text-align: left;
+    width: 500px;
+    font-family: monospace;
+    color: black;
+    display:flex;
+    align-items: start;
+    justify-content: start;
+    /* align-self: flex-start; */
+}
+h3{
+    
+    width: 500px;
+    font-family: monospace;
+    color:rgb(43, 226, 137);
+    display:flex;
+    align-items:flex-end;
+    justify-content:flex-end;
+    /* align-self: flex-end; */
+    font-size:larger;
+}
+.b{
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end; 
+
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/5/5b/Jagannath_Temple_View%2CPuri.jpg");
+       background-size :cover ;
+    background-repeat: no-repeat;
+    background-position:center;
+}
+.c{
+    background-image: url(https://substackcdn.com/image/fetch/$s_!4JVY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc4002fbb-2dcc-439c-80d8-a49107ecb3e9_1200x675.jpeg);
+}
+.d{
+     background-image: url(https://media.istockphoto.com/id/1004678160/photo/durgapur-west-bengal-india-july-2018-idols-of-jagannath-balaram-suvadra-at-rath-yatra.jpg?s=2048x2048&w=is&k=20&c=9BedIUeLv9vp4zuphRE4xyBpGr7PjwHNLGxW8eS0sfQ=);
+        background-size :cover ;
+    background-repeat: no-repeat;
+    background-position:center;
+}
+.e{
+     background-image: url(https://media.istockphoto.com/id/523041362/photo/indian-sweets.jpg?s=2048x2048&w=is&k=20&c=_Gw5dECHee-WiRoPk5Xzwcsh8rU7B3uL1UaUQfZfiV8=);
+        background-size :cover ;
+    background-repeat: no-repeat;
+    background-position:center;
+}
+.f{
+     background-image: url(https://i.pinimg.com/736x/26/eb/7a/26eb7a68d80cf83ed8d39e049ef70dd6.jpg);
+}
+.g{
+     background-image: url(https://media.licdn.com/dms/image/v2/C4E12AQEGgviF9l96Mg/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1595491413809?e=2147483647&v=beta&t=aeFoOcfFe2esFjb7Z_Zf16mhIXpur7czFTFXcEEvBs4);
+}
+.h{
+     background-image: url(https://static.vecteezy.com/system/resources/thumbnails/050/345/179/small_2x/lotus-flower-on-water-covered-by-sunset-light-photo.jpeg);
+}
+.i{
+     background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCp-MKAYnwBb0mFloh2EGNlNZqPDcf0mGMvA&s);
+}
+.j{
+     background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvZ57MMb0A5jsjV8fBxYkT-GeHpFANhNnVmw&s);
+}

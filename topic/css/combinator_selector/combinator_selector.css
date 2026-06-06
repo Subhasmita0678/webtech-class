@@ -1,0 +1,22 @@
+ 
+ 
+ 
+ /* div p{
+    color: red;
+} */
+ /* direct child selector */
+ /* div > p{
+    color: aqua;
+ } */
+
+ /* div + p{
+    color: aqua;
+ } */
+  div~p{
+    color:red ;
+  }
+
+  parent    child  
+  parent >  child  
+  eldersibling+younger sibling   
+  elder sibling  ~ all sibling
